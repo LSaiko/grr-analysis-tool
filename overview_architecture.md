@@ -40,7 +40,7 @@ Python >= 3.9 (reportlab 4.x). Required: pandas, numpy, matplotlib, reportlab. O
 ## Known limitations and open questions
 - AIAG average-and-range method with rounded K constants; the ANOVA method lives only in `msa_toolkit`.
 - `pyproject.toml` declares `requires-python >= 3.7` and `build-backend = "setuptools.backends.legacy:build"`, which conflicts with the Python 3.9 floor in README/requirements and is not the usual setuptools backend name; packaging/install via `pip install -e .` was not verified here.
-- `CHANGELOG.md` has no entries for the `--json`, Kappa dashboard or `--explain` work dated 2026-09-13 (only 2.0.0 and an Unreleased block); `README_TOOLKIT.md` still says Python >= 3.7.
+- `Changelog.md` has no entries for the `--json`, Kappa dashboard or `--explain` work dated 2026-09-13 (only 2.0.0 and an Unreleased block); `README_TOOLKIT.md` still says Python >= 3.7.
 - Test suite could not be executed in the authoring environment (scipy not installed); counts are not stated.
 - `BRANCHES.md` lists example branches that were not checked against the remote.
 

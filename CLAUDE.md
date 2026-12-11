@@ -1,6 +1,6 @@
 # CLAUDE.md — grr-analysis-tool
 
-Gauge R&R (GR&R) analysis following AIAG MSA 4th Edition (crossed Average & Range method), plus an `msa_toolkit` package (ANOVA, capability, SPC control charts). Produces console, PDF, HTML-dashboard, JSON and `TestEvidence` outputs. Context: 21 CFR 820.72. See `README.md`, `README_TOOLKIT.md`, `overview_architecture.md`, `CHANGELOG.md`.
+Gauge R&R (GR&R) analysis following AIAG MSA 4th Edition (crossed Average & Range method), plus an `msa_toolkit` package (ANOVA, capability, SPC control charts). Produces console, PDF, HTML-dashboard, JSON and `TestEvidence` outputs. Context: 21 CFR 820.72. See `README.md`, `README_TOOLKIT.md`, `overview_architecture.md`, `Changelog.md`.
 
 ## Claude role
 **Maintainer / optional narrator.** The only runtime Claude call is `--explain` (`msa_toolkit/explainer.py`): it turns a GR&R JSON summary into a short plain-English narrative. It is best-effort and never blocks report generation.
@@ -35,4 +35,4 @@ CI: `.github/workflows/ci.yml` runs pytest with coverage on Python 3.9, 3.11, 3.
 - Dataclasses for results (`GRRResults`, `NestedGRRResults`, `AttributeGRRResults`, `StudySummary`); `matplotlib` for charts, `reportlab` for PDF, hand-built Chart.js HTML for dashboards.
 - CSV layout: `Part,Operator,Trial1..TrialN` (2-5 trials, 2-5 operators, 2-10 parts).
 - `.gitignore` ignores `*.pdf` and `*.html` except the three named example reports and the example dashboard.
-- Note the filename: the existing changelog is uppercase `CHANGELOG.md` (Keep a Changelog); do not add a second `Changelog.md`.
+- Note the filename: the changelog is `Changelog.md` (Keep a Changelog); do not add a second changelog file.
