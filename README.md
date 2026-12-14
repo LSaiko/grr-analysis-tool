@@ -384,7 +384,7 @@ Install dependencies:
 pip install -r requirements.txt
 ```
 
-> **scipy** is an optional dependency; install with `pip install scipy` to enable p-value output in ANOVA mode (planned v1.2.0 feature). The tool degrades gracefully if scipy is absent.
+> **scipy** is an optional dependency; install with `pip install scipy` to enable p-value output in ANOVA mode (implemented in `msa_toolkit/anova.py`). The tool degrades gracefully if scipy is absent.
 
 ---
 

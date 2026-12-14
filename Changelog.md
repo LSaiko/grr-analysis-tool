@@ -7,6 +7,9 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Fixed
+- README: removed stale "planned v1.2.0" note on ANOVA p-values (already implemented in `msa_toolkit/anova.py` and `grr_tool.py`; scipy optional)
+
 ### Added
 - `--test-evidence` / `--requirement-ids`: traceability-matrix-dhf `TestEvidence` export (type=GRR),
   additive; PDF output byte-identical. Contract in `schemas/test-evidence.schema.json`
